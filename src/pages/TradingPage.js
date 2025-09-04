@@ -121,13 +121,13 @@ function TradingPage(props) {
     React.createElement('div', { className: 'max-w-2xl mx-auto' },
       // Header
       React.createElement('div', { className: 'text-center mb-8' },
-        React.createElement('h1', { className: 'text-3xl font-bold text-gray-900 mb-2' },
-          isBuying ? 'Buy Cryptocurrency' : 'Sell Cryptocurrency'
+        React.createElement('h1', { className: 'text-3xl font-bold text-white mb-2' },
+          isBuying ? 'Spot Trading - Buy' : 'P2P Trading - Sell'
         ),
-        React.createElement('p', { className: 'text-gray-600' },
+        React.createElement('p', { className: 'text-gray-300' },
           isBuying 
-            ? 'Purchase crypto using Standard Bank ATMs or bank transfers'
-            : 'Sell your cryptocurrency for South African Rand'
+            ? 'Professional spot trading with real-time market prices and instant execution'
+            : 'Peer-to-peer trading with competitive rates and secure escrow'
         )
       ),
 

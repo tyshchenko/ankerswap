@@ -45,12 +45,12 @@ function DashboardPage() {
   }, []);
 
   var quickActions = [
-    { title: 'Buy Crypto', href: '/trade/buy', icon: '📈', color: 'bg-green-100 text-green-600' },
-    { title: 'Sell Crypto', href: '/trade/sell', icon: '📉', color: 'bg-red-100 text-red-600' },
-    { title: 'Manage Wallets', href: '/wallets', icon: '💳', color: 'bg-blue-100 text-blue-600' },
-    { title: 'Bank Account', href: '/bank', icon: '🏦', color: 'bg-purple-100 text-purple-600' },
-    { title: 'Referrals', href: '/referrals', icon: '👥', color: 'bg-yellow-100 text-yellow-600' },
-    { title: 'Statistics', href: '/stats', icon: '📊', color: 'bg-gray-100 text-gray-600' }
+    { title: 'Spot Trading', href: '/trade/buy', icon: '📈', color: 'bg-green-900 text-green-400' },
+    { title: 'P2P Trading', href: '/trade/sell', icon: '🔄', color: 'bg-blue-900 text-blue-400' },
+    { title: 'Wallet', href: '/wallets', icon: '💼', color: 'bg-slate-700 text-slate-300' },
+    { title: 'Funding', href: '/bank', icon: '🏦', color: 'bg-purple-900 text-purple-400' },
+    { title: 'Earn', href: '/referrals', icon: '💰', color: 'bg-yellow-900 text-yellow-400' },
+    { title: 'Trade History', href: '/stats', icon: '📊', color: 'bg-gray-700 text-gray-300' }
   ];
 
   var formatCurrency = function(amount) {
@@ -73,11 +73,11 @@ function DashboardPage() {
   return React.createElement('div', { className: 'container py-8' },
     // Welcome Section
     React.createElement('div', { className: 'mb-8' },
-      React.createElement('h1', { className: 'text-3xl font-bold text-gray-900 mb-2' },
-        'Welcome back, ' + auth.user.full_name.split(' ')[0] + '!'
+      React.createElement('h1', { className: 'text-3xl font-bold text-white mb-2' },
+        'Portfolio Overview - ' + auth.user.full_name.split(' ')[0]
       ),
-      React.createElement('p', { className: 'text-gray-600' },
-        'Manage your cryptocurrency portfolio and trade with confidence.'
+      React.createElement('p', { className: 'text-gray-300' },
+        'Advanced crypto trading dashboard with real-time market data and portfolio analytics.'
       ),
       !auth.user.is_verified && React.createElement('div', { className: 'mt-4 p-4 bg-yellow-100 rounded-lg' },
         React.createElement('div', { className: 'flex items-center' },

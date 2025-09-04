@@ -121,9 +121,9 @@ function WalletsPage() {
     React.createElement('div', { className: 'max-w-4xl mx-auto' },
       // Header
       React.createElement('div', { className: 'mb-8' },
-        React.createElement('h1', { className: 'text-3xl font-bold text-gray-900 mb-2' }, 'Crypto Wallets'),
-        React.createElement('p', { className: 'text-gray-600' },
-          'Manage your cryptocurrency wallet addresses for receiving funds.'
+        React.createElement('h1', { className: 'text-3xl font-bold text-white mb-2' }, 'Wallet Management'),
+        React.createElement('p', { className: 'text-gray-300' },
+          'Manage your crypto wallets and addresses for deposits and withdrawals.'
         )
       ),
 

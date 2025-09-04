@@ -581,8 +581,8 @@ body::before {
 
 /* Loading spinner */
 .spinner {
-  border: 3px solid rgba(255, 255, 255, 0.3);
-  border-top: 3px solid rgba(37, 99, 235, 0.8);
+  border: 3px solid rgba(148, 163, 184, 0.3);
+  border-top: 3px solid rgba(59, 130, 246, 0.8);
   border-radius: 50%;
   width: 32px;
   height: 32px;
@@ -592,6 +592,79 @@ body::before {
 @keyframes spin {
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
+}
+
+/* Crypto Exchange Specific Styles */
+.price-up {
+  color: rgb(34, 197, 94) !important;
+}
+
+.price-down {
+  color: rgb(239, 68, 68) !important;
+}
+
+.price-neutral {
+  color: rgb(148, 163, 184) !important;
+}
+
+.trading-pair {
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+  font-weight: 600;
+}
+
+.price-display {
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 1.1em;
+}
+
+.market-data-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.trading-interface {
+  background: rgba(30, 41, 59, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 0.75rem;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.order-book-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.25rem 0.5rem;
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+  font-size: 0.875rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.portfolio-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgb(96, 165, 250);
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+}
+
+.change-indicator {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.crypto-logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.75rem;
+  margin-right: 0.5rem;
 }
 
 /* Responsive utilities */

@@ -15,14 +15,17 @@ function Navbar() {
   var setMobileMenuOpen = mobileMenuState[1];
 
   var navigation = auth.isAuthenticated ? [
-    { name: 'Dashboard', href: '/dashboard' },
-    { name: 'Buy', href: '/trade/buy' },
-    { name: 'Sell', href: '/trade/sell' },
+    { name: 'Portfolio', href: '/dashboard' },
+    { name: 'Markets', href: '/markets' },
+    { name: 'Trade', href: '/trade/buy' },
+    { name: 'P2P', href: '/trade/sell' },
     { name: 'Wallets', href: '/wallets' },
-    { name: 'Bank', href: '/bank' },
-    { name: 'Referrals', href: '/referrals' },
-    { name: 'Stats', href: '/stats' }
-  ] : [];
+    { name: 'Earn', href: '/referrals' },
+    { name: 'History', href: '/stats' }
+  ] : [
+    { name: 'Markets', href: '/markets' },
+    { name: 'Trade', href: '/trade' }
+  ];
 
   var handleLogout = function() {
     auth.logout();
@@ -36,9 +39,9 @@ function Navbar() {
         React.createElement('div', { className: 'flex items-center' },
           React.createElement(Link, { to: '/', className: 'flex items-center' },
             React.createElement('div', { 
-              className: 'w-10 h-10 bg-blue-600 rounded-full text-white font-bold flex items-center justify-center text-sm mr-3 glass-card' 
-            }, 'A'),
-            React.createElement('span', { className: 'text-xl font-bold text-gray-900' }, 'AnkerPay Classic')
+              className: 'w-10 h-10 bg-blue-500 rounded-lg text-white font-bold flex items-center justify-center text-sm mr-3 glass-card' 
+            }, '₿'),
+            React.createElement('span', { className: 'text-xl font-bold text-white' }, 'CryptoX')
           )
         ),
 
@@ -60,7 +63,7 @@ function Navbar() {
         React.createElement('div', { className: 'flex items-center' },
           auth.isAuthenticated ? React.createElement('div', { className: 'flex items-center' },
             React.createElement('div', { className: 'hidden-mobile flex items-center mr-4' },
-              React.createElement('span', { className: 'text-sm text-gray-700' }, auth.user.full_name),
+              React.createElement('span', { className: 'text-sm text-gray-200' }, auth.user.full_name),
               !auth.user.is_verified && React.createElement('span', { 
                 className: 'ml-2 px-3 py-1 status-badge text-yellow-800' 
               }, 'Verify Age')
@@ -79,8 +82,8 @@ function Navbar() {
             onClick: function() { setMobileMenuOpen(!mobileMenuOpen); },
             className: 'hidden-desktop glass-card p-3 ml-2 rounded-lg border border-white border-opacity-30 text-xl font-bold transition-all duration-300',
             style: { 
-              backgroundColor: 'rgba(255, 255, 255, 0.1)',
-              color: 'rgb(17, 24, 39)',
+              backgroundColor: 'rgba(51, 65, 85, 0.4)',
+              color: 'rgb(226, 232, 240)',
               minWidth: '48px',
               minHeight: '48px'
             }
@@ -95,9 +98,9 @@ function Navbar() {
       },
         auth.isAuthenticated ? React.createElement('div', null,
           React.createElement('div', { className: 'mb-4 p-4 glass rounded-lg' },
-            React.createElement('div', { className: 'font-medium text-gray-900' }, auth.user.full_name),
+            React.createElement('div', { className: 'font-medium text-white' }, auth.user.full_name),
             !auth.user.is_verified && React.createElement('div', { 
-              className: 'text-sm text-yellow-800 mt-1 font-medium' 
+              className: 'text-sm text-yellow-400 mt-1 font-medium' 
             }, 'Age verification required')
           ),
           navigation.map(function(item) {

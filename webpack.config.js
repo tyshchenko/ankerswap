@@ -47,16 +47,19 @@ module.exports = {
     })
   ],
   devServer: {
-    port: 3000,
+    host: '0.0.0.0',
+    port: 5000,
     hot: true,
-    open: true,
+    open: false,
     historyApiFallback: true,
-    proxy: {
-      '/api': {
+    allowedHosts: 'all',
+    proxy: [
+      {
+        context: ['/api'],
         target: 'http://localhost:3001',
         changeOrigin: true
       }
-    }
+    ]
   },
   target: ['web', 'es5']
 };

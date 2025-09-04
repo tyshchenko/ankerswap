@@ -232,7 +232,7 @@ function MarketsPage() {
           ),
           
           // Filters
-          React.createElement('div', { className: 'flex gap-4 w-full md:w-auto' },
+          React.createElement('div', { className: 'flex gap-4 w-full md:w-auto market-filters' },
             // Category Filter
             React.createElement('select', {
               value: selectedCategory,

@@ -11,10 +11,10 @@ html {
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
-  color: rgb(17, 24, 39);
-  background: linear-gradient(135deg, rgb(99, 102, 241) 0%, rgb(139, 92, 246) 25%, rgb(219, 39, 119) 50%, rgb(239, 68, 68) 75%, rgb(249, 115, 22) 100%);
+  color: rgb(226, 232, 240);
+  background: linear-gradient(135deg, rgb(15, 23, 42) 0%, rgb(30, 41, 59) 50%, rgb(15, 23, 42) 100%);
   background-attachment: fixed;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
@@ -22,7 +22,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Glass morphism background overlay */
+/* Dark theme background overlay */
 body::before {
   content: '';
   position: fixed;
@@ -30,7 +30,7 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(0px);
   -webkit-backdrop-filter: blur(0px);
   pointer-events: none;
@@ -219,64 +219,68 @@ body::before {
 .font-semibold { font-weight: 600; }
 .font-bold { font-weight: 700; }
 
-/* Colors */
+/* Dark Theme Colors */
 .text-white { color: rgb(255, 255, 255); }
-.text-gray-500 { color: rgb(107, 114, 128); }
-.text-gray-600 { color: rgb(75, 85, 99); }
-.text-gray-700 { color: rgb(55, 65, 81); }
-.text-gray-800 { color: rgb(31, 41, 55); }
-.text-gray-900 { color: rgb(17, 24, 39); }
-.text-blue-600 { color: rgb(37, 99, 235); }
-.text-blue-700 { color: rgb(29, 78, 216); }
-.text-blue-800 { color: rgb(30, 64, 175); }
-.text-blue-900 { color: rgb(30, 58, 138); }
-.text-green-600 { color: rgb(22, 163, 74); }
-.text-green-700 { color: rgb(21, 128, 61); }
-.text-green-800 { color: rgb(22, 101, 52); }
-.text-red-600 { color: rgb(220, 38, 38); }
-.text-red-700 { color: rgb(185, 28, 28); }
-.text-red-800 { color: rgb(153, 27, 27); }
-.text-yellow-600 { color: rgb(217, 119, 6); }
-.text-yellow-700 { color: rgb(180, 83, 9); }
-.text-yellow-800 { color: rgb(146, 64, 14); }
-.text-purple-600 { color: rgb(147, 51, 234); }
+.text-gray-50 { color: rgb(248, 250, 252); }
+.text-gray-100 { color: rgb(241, 245, 249); }
+.text-gray-200 { color: rgb(226, 232, 240); }
+.text-gray-300 { color: rgb(203, 213, 225); }
+.text-gray-400 { color: rgb(148, 163, 184); }
+.text-gray-500 { color: rgb(100, 116, 139); }
+.text-gray-600 { color: rgb(71, 85, 105); }
+.text-gray-700 { color: rgb(51, 65, 85); }
+.text-gray-800 { color: rgb(30, 41, 59); }
+.text-gray-900 { color: rgb(15, 23, 42); }
+.text-slate-300 { color: rgb(203, 213, 225); }
+.text-slate-400 { color: rgb(148, 163, 184); }
+.text-blue-400 { color: rgb(96, 165, 250); }
+.text-blue-500 { color: rgb(59, 130, 246); }
+.text-green-400 { color: rgb(34, 197, 94); }
+.text-green-500 { color: rgb(34, 197, 94); }
+.text-red-400 { color: rgb(248, 113, 113); }
+.text-red-500 { color: rgb(239, 68, 68); }
+.text-yellow-400 { color: rgb(250, 204, 21); }
+.text-purple-400 { color: rgb(196, 181, 253); }
+.text-cyan-400 { color: rgb(34, 211, 238); }
 
-.bg-white { background-color: rgb(255, 255, 255); }
-.bg-gray-50 { background-color: rgba(249, 250, 251, 0.8); }
-.bg-gray-100 { background-color: rgba(243, 244, 246, 0.9); }
-.bg-gray-200 { background-color: rgba(229, 231, 235, 0.9); }
-.bg-blue-50 { background-color: rgba(239, 246, 255, 0.8); }
-.bg-blue-100 { background-color: rgba(219, 234, 254, 0.9); }
-.bg-blue-600 { background-color: rgb(37, 99, 235); }
-.bg-blue-700 { background-color: rgb(29, 78, 216); }
-.bg-green-100 { background-color: rgba(220, 252, 231, 0.9); }
-.bg-red-100 { background-color: rgba(254, 226, 226, 0.9); }
-.bg-yellow-100 { background-color: rgba(254, 243, 199, 0.9); }
-.bg-purple-100 { background-color: rgba(243, 232, 255, 0.9); }
+/* Dark Theme Backgrounds */
+.bg-slate-900 { background-color: rgb(15, 23, 42); }
+.bg-slate-800 { background-color: rgb(30, 41, 59); }
+.bg-slate-700 { background-color: rgb(51, 65, 85); }
+.bg-slate-600 { background-color: rgb(71, 85, 105); }
+.bg-gray-900 { background-color: rgba(15, 23, 42, 0.95); }
+.bg-gray-800 { background-color: rgba(30, 41, 59, 0.95); }
+.bg-gray-700 { background-color: rgba(51, 65, 85, 0.95); }
+.bg-blue-900 { background-color: rgba(30, 58, 138, 0.8); }
+.bg-blue-800 { background-color: rgba(30, 64, 175, 0.8); }
+.bg-green-900 { background-color: rgba(20, 83, 45, 0.8); }
+.bg-green-800 { background-color: rgba(22, 101, 52, 0.8); }
+.bg-red-900 { background-color: rgba(127, 29, 29, 0.8); }
+.bg-red-800 { background-color: rgba(153, 27, 27, 0.8); }
 
-/* Glass Morphism Effects */
+/* Dark Glass Morphism Effects */
 .glass {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(51, 65, 85, 0.4);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
 }
 
 .glass-strong {
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(30, 41, 59, 0.6);
   backdrop-filter: blur(30px);
   -webkit-backdrop-filter: blur(30px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6);
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(51, 65, 85, 0.3);
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
 }
 
 /* Buttons with Glass Morphism */
@@ -322,16 +326,16 @@ body::before {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.8), rgba(29, 78, 216, 0.9));
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.9), rgba(37, 99, 235, 1));
   color: white;
-  border-color: rgba(37, 99, 235, 0.3);
-  box-shadow: 0 4px 15px 0 rgba(37, 99, 235, 0.3);
+  border-color: rgba(59, 130, 246, 0.4);
+  box-shadow: 0 4px 15px 0 rgba(59, 130, 246, 0.3);
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(29, 78, 216, 0.9), rgba(30, 64, 175, 1));
+  background: linear-gradient(135deg, rgba(37, 99, 235, 1), rgba(29, 78, 216, 1));
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px 0 rgba(37, 99, 235, 0.4);
+  box-shadow: 0 8px 25px 0 rgba(59, 130, 246, 0.5);
 }
 
 .btn-secondary {
@@ -347,40 +351,43 @@ body::before {
 }
 
 .btn-success {
-  background: linear-gradient(135deg, rgba(22, 163, 74, 0.8), rgba(21, 128, 61, 0.9));
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.9), rgba(22, 163, 74, 1));
   color: white;
-  border-color: rgba(22, 163, 74, 0.3);
-  box-shadow: 0 4px 15px 0 rgba(22, 163, 74, 0.3);
+  border-color: rgba(34, 197, 94, 0.4);
+  box-shadow: 0 4px 15px 0 rgba(34, 197, 94, 0.3);
 }
 
 .btn-success:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(21, 128, 61, 0.9), rgba(22, 101, 52, 1));
+  background: linear-gradient(135deg, rgba(22, 163, 74, 1), rgba(21, 128, 61, 1));
   transform: translateY(-2px);
+  box-shadow: 0 8px 25px 0 rgba(34, 197, 94, 0.5);
 }
 
 .btn-danger {
-  background: linear-gradient(135deg, rgba(220, 38, 38, 0.8), rgba(185, 28, 28, 0.9));
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.9), rgba(220, 38, 38, 1));
   color: white;
-  border-color: rgba(220, 38, 38, 0.3);
-  box-shadow: 0 4px 15px 0 rgba(220, 38, 38, 0.3);
+  border-color: rgba(239, 68, 68, 0.4);
+  box-shadow: 0 4px 15px 0 rgba(239, 68, 68, 0.3);
 }
 
 .btn-danger:hover:not(:disabled) {
-  background: linear-gradient(135deg, rgba(185, 28, 28, 0.9), rgba(153, 27, 27, 1));
+  background: linear-gradient(135deg, rgba(220, 38, 38, 1), rgba(185, 28, 28, 1));
   transform: translateY(-2px);
+  box-shadow: 0 8px 25px 0 rgba(239, 68, 68, 0.5);
 }
 
 .btn-outline {
-  background: rgba(255, 255, 255, 0.1);
-  color: rgb(17, 24, 39);
-  border-color: rgba(209, 213, 219, 0.5);
+  background: rgba(51, 65, 85, 0.3);
+  color: rgb(226, 232, 240);
+  border-color: rgba(148, 163, 184, 0.4);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
 
 .btn-outline:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(71, 85, 105, 0.5);
   transform: translateY(-2px);
+  border-color: rgba(148, 163, 184, 0.6);
 }
 
 /* Forms with Glass Morphism */
@@ -392,7 +399,7 @@ body::before {
   display: block;
   font-size: 0.875rem;
   font-weight: 600;
-  color: rgb(17, 24, 39);
+  color: rgb(226, 232, 240);
   margin-bottom: 0.5rem;
 }
 
@@ -400,12 +407,12 @@ body::before {
   display: block;
   width: 100%;
   padding: 0.875rem 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(148, 163, 184, 0.3);
   border-radius: 0.75rem;
   font-size: 1rem;
   line-height: 1.5;
-  color: rgb(17, 24, 39);
-  background: rgba(255, 255, 255, 0.2);
+  color: rgb(226, 232, 240);
+  background: rgba(51, 65, 85, 0.4);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   transition: all 0.3s ease;
@@ -422,13 +429,13 @@ body::before {
 
 .form-input:focus {
   outline: none;
-  border-color: rgba(37, 99, 235, 0.6);
-  background: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+  border-color: rgba(59, 130, 246, 0.6);
+  background: rgba(71, 85, 105, 0.5);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
 }
 
 .form-input::placeholder {
-  color: rgba(107, 114, 128, 0.8);
+  color: rgba(148, 163, 184, 0.7);
 }
 
 .form-error {
@@ -438,27 +445,28 @@ body::before {
   margin-top: 0.5rem;
 }
 
-/* Glass Cards */
+/* Dark Glass Cards */
 .card {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(51, 65, 85, 0.4);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(148, 163, 184, 0.2);
   border-radius: 1rem;
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
   overflow: hidden;
   transition: all 0.3s ease;
 }
 
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.5);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.7);
+  border-color: rgba(148, 163, 184, 0.3);
 }
 
 .card-header {
   padding: 1.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  background: rgba(30, 41, 59, 0.3);
 }
 
 .card-body {
@@ -472,13 +480,13 @@ body::before {
   }
 }
 
-/* Navigation with Glass Morphism */
+/* Dark Navigation with Glass Morphism */
 .navbar {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(30, 41, 59, 0.8);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -490,7 +498,7 @@ body::before {
   text-decoration: none;
   font-size: 0.875rem;
   font-weight: 600;
-  color: rgb(17, 24, 39);
+  color: rgb(203, 213, 225);
   transition: all 0.3s ease;
   position: relative;
   min-height: 40px;
@@ -507,22 +515,23 @@ body::before {
 }
 
 .nav-link:hover {
-  color: rgb(37, 99, 235);
-  background: rgba(255, 255, 255, 0.2);
+  color: rgb(96, 165, 250);
+  background: rgba(71, 85, 105, 0.4);
   transform: translateY(-1px);
 }
 
 .nav-link.active {
-  color: rgb(37, 99, 235);
-  background: rgba(37, 99, 235, 0.15);
-  border: 1px solid rgba(37, 99, 235, 0.3);
+  color: rgb(96, 165, 250);
+  background: rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.4);
 }
 
-/* Hero section with enhanced glass effect */
+/* Dark Hero section with crypto exchange styling */
 .hero {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.9) 0%, rgba(139, 92, 246, 0.9) 25%, rgba(219, 39, 119, 0.9) 50%, rgba(239, 68, 68, 0.9) 75%, rgba(249, 115, 22, 0.9) 100%);
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.9) 50%, rgba(51, 65, 85, 0.9) 100%);
   position: relative;
   overflow: hidden;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
 }
 
 .hero::before {
@@ -532,7 +541,7 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
   backdrop-filter: blur(1px);
   -webkit-backdrop-filter: blur(1px);
 }
@@ -561,14 +570,14 @@ body::before {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
-.crypto-icon.btc { background: linear-gradient(135deg, rgba(247, 147, 26, 0.8), rgba(247, 147, 26, 1)); }
-.crypto-icon.eth { background: linear-gradient(135deg, rgba(37, 99, 235, 0.8), rgba(37, 99, 235, 1)); }
-.crypto-icon.usdc { background: linear-gradient(135deg, rgba(59, 130, 246, 0.8), rgba(59, 130, 246, 1)); }
-.crypto-icon.usdt { background: linear-gradient(135deg, rgba(34, 197, 94, 0.8), rgba(34, 197, 94, 1)); }
-.crypto-icon.sol { background: linear-gradient(135deg, rgba(147, 51, 234, 0.8), rgba(147, 51, 234, 1)); }
-.crypto-icon.bnb { background: linear-gradient(135deg, rgba(234, 179, 8, 0.8), rgba(234, 179, 8, 1)); }
-.crypto-icon.xrp { background: linear-gradient(135deg, rgba(55, 65, 81, 0.8), rgba(55, 65, 81, 1)); }
-.crypto-icon.trx { background: linear-gradient(135deg, rgba(220, 38, 38, 0.8), rgba(220, 38, 38, 1)); }
+.crypto-icon.btc { background: linear-gradient(135deg, rgba(247, 147, 26, 0.9), rgba(251, 191, 36, 1)); }
+.crypto-icon.eth { background: linear-gradient(135deg, rgba(96, 165, 250, 0.9), rgba(59, 130, 246, 1)); }
+.crypto-icon.usdc { background: linear-gradient(135deg, rgba(34, 211, 238, 0.9), rgba(6, 182, 212, 1)); }
+.crypto-icon.usdt { background: linear-gradient(135deg, rgba(34, 197, 94, 0.9), rgba(22, 163, 74, 1)); }
+.crypto-icon.sol { background: linear-gradient(135deg, rgba(168, 85, 247, 0.9), rgba(147, 51, 234, 1)); }
+.crypto-icon.bnb { background: linear-gradient(135deg, rgba(250, 204, 21, 0.9), rgba(234, 179, 8, 1)); }
+.crypto-icon.xrp { background: linear-gradient(135deg, rgba(148, 163, 184, 0.9), rgba(100, 116, 139, 1)); }
+.crypto-icon.trx { background: linear-gradient(135deg, rgba(248, 113, 113, 0.9), rgba(239, 68, 68, 1)); }
 
 /* Loading spinner */
 .spinner {

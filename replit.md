@@ -1,22 +1,25 @@
-# AnkerPay Classic Frontend
+# CryptoX Professional Trading Platform
 
 ## Overview
-AnkerPay Classic Frontend is a React-based cryptocurrency exchange platform with a modern dark theme inspired by Replit's official themes. The application provides a professional trading interface with glassmorphism effects and crypto exchange styling.
+CryptoX is a professional-grade cryptocurrency exchange platform with advanced trading features similar to Axiom Trade and other institutional platforms. Built with React and featuring a modern dark theme inspired by Replit's official themes, it provides comprehensive trading tools and analytics.
 
 ## Project Architecture
 - **Framework**: React 17.0.2 (classic React without JSX)
 - **Build System**: Webpack 5 with custom configuration
-- **Styling**: Custom CSS with dark theme and glassmorphism effects
+- **Styling**: Custom CSS with dark theme and professional glassmorphism effects
 - **Routing**: React Router DOM 6.2.1
 - **State Management**: React Context API for authentication
 - **HTTP Client**: Axios for API communication
 
-## Key Features
-- Dark crypto exchange theme similar to Replit's official themes
-- Glassmorphism UI effects adapted for dark backgrounds
-- Responsive design optimized for both desktop and mobile
-- Protected routes with authentication flow
-- Modern crypto trading interface design
+## Advanced Features
+- **Professional Trading Interface**: Multi-panel trading terminal with order book, charts, and advanced order types
+- **Portfolio Analytics**: Comprehensive P&L tracking, risk metrics, and performance analysis
+- **Algorithmic Trading**: Automated trading bots with multiple strategy templates
+- **API Trading**: RESTful and WebSocket API access for algorithmic trading
+- **Margin Trading**: Leverage trading with position management and risk controls
+- **Real-time Market Data**: Live price feeds, order books, and trading volumes
+- **Advanced Charts**: Professional trading charts with technical indicators
+- **Risk Management**: Portfolio risk analysis, VaR calculations, and position sizing tools
 
 ## Recent Changes (Sept 04, 2025)
 - Configured Webpack dev server for Replit environment (host: 0.0.0.0, port: 5000)

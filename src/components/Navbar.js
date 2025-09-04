@@ -17,14 +17,17 @@ function Navbar() {
   var navigation = auth.isAuthenticated ? [
     { name: 'Portfolio', href: '/dashboard' },
     { name: 'Markets', href: '/markets' },
-    { name: 'Trade', href: '/trade/buy' },
+    { name: 'Pro Trading', href: '/advanced-trading' },
+    { name: 'Analytics', href: '/portfolio-analytics' },
+    { name: 'API/Bots', href: '/api-trading' },
+    { name: 'Spot', href: '/trade/buy' },
     { name: 'P2P', href: '/trade/sell' },
-    { name: 'Wallets', href: '/wallets' },
-    { name: 'Earn', href: '/referrals' },
-    { name: 'History', href: '/stats' }
+    { name: 'Wallets', href: '/wallets' }
   ] : [
     { name: 'Markets', href: '/markets' },
-    { name: 'Trade', href: '/trade' }
+    { name: 'Pro Trading', href: '/advanced-trading' },
+    { name: 'Analytics', href: '/portfolio-analytics' },
+    { name: 'API/Bots', href: '/api-trading' }
   ];
 
   var handleLogout = function() {

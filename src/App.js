@@ -20,6 +20,9 @@ var BankAccountPage = require('./pages/BankAccountPage');
 var ReferralsPage = require('./pages/ReferralsPage');
 var StatsPage = require('./pages/StatsPage');
 var MarketsPage = require('./pages/MarketsPage');
+var AdvancedTradingPage = require('./pages/AdvancedTradingPage');
+var PortfolioAnalyticsPage = require('./pages/PortfolioAnalyticsPage');
+var APITradingPage = require('./pages/APITradingPage');
 
 // Protected route wrapper
 function ProtectedRoute(props) {
@@ -88,6 +91,18 @@ function App() {
         React.createElement(Route, {
           path: '/markets',
           element: React.createElement(MarketsPage)
+        }),
+        React.createElement(Route, {
+          path: '/advanced-trading',
+          element: React.createElement(AdvancedTradingPage)
+        }),
+        React.createElement(Route, {
+          path: '/portfolio-analytics',
+          element: React.createElement(PortfolioAnalyticsPage)
+        }),
+        React.createElement(Route, {
+          path: '/api-trading',
+          element: React.createElement(APITradingPage)
         }),
         
         // Protected routes

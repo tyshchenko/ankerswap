@@ -19,6 +19,7 @@ var WalletsPage = require('./pages/WalletsPage');
 var BankAccountPage = require('./pages/BankAccountPage');
 var ReferralsPage = require('./pages/ReferralsPage');
 var StatsPage = require('./pages/StatsPage');
+var MarketsPage = require('./pages/MarketsPage');
 
 // Protected route wrapper
 function ProtectedRoute(props) {
@@ -83,6 +84,10 @@ function App() {
           element: auth.user 
             ? React.createElement(Navigate, { to: '/dashboard' })
             : React.createElement(RegisterPage)
+        }),
+        React.createElement(Route, {
+          path: '/markets',
+          element: React.createElement(MarketsPage)
         }),
         
         // Protected routes
